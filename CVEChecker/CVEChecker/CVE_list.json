@@ -1,0 +1,39 @@
+{
+  "cves": [
+    {
+      "id": "CVE-2024-1086",
+      "description": "Уязвимость в ядре Linux, позволяет повысить права доступа",
+      "library": "linux-kernel",
+      "version": "5.14 - 6.6",
+      "severity": "high"
+    },
+    {
+      "id": "CVE-2024-6387",
+      "description": "Ошибка в OpenSSH, позволяет удалённо выполнить код",
+      "library": "openssh",
+      "version": "9.5 - 9.7",
+      "severity": "critical"
+    },
+    {
+      "id": "CVE-2023-38831",
+      "description": "Уязвимость в WinRAR, позволяет запустить вредоносный код",
+      "library": "winrar",
+      "version": "6.23",
+      "severity": "high"
+    },
+    {
+      "id": "CVE-2022-0847",
+      "description": "Dirty Pipe - уязвимость в ядре Linux для повышения прав",
+      "library": "linux-kernel",
+      "version": "5.8 - 5.16",
+      "severity": "high"
+    },
+    {
+      "id": "CVE-2024-4577",
+      "description": "PHP CGI аргумент инъекция, удалённое выполнение кода",
+      "library": "php",
+      "version": "8.1 - 8.3",
+      "severity": "critical"
+    }
+  ]
+}

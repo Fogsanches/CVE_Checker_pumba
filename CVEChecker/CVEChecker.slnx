@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CVEChecker/CVEChecker.vcxproj" Id="89e5bfa7-5505-44ca-9637-66dd50edbb31" />
+</Solution>
